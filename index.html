@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Michel Gomez</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="top-navbar">
+        <div class="logo">Michel GOMEZ</div>
+        <nav>
+            <ul id="tabs">
+                <li class="tab-link active" data-tab="accueil"><i class="fa-solid fa-house"></i> Accueil</li>
+                <li class="tab-link" data-tab="apropos"><i class="fa-regular fa-user"></i> À propos</li>
+                <li class="tab-link" data-tab="bts"><i class="fa-solid fa-terminal"></i> BTS SIO</li>
+                <li class="tab-link" data-tab="entreprise"><i class="fa-solid fa-building"></i> Entreprise</li>
+                <li class="tab-link" data-tab="certifications"><i class="fa-solid fa-certificate"></i> Certifications</li>
+                <li class="tab-link" data-tab="projets"><i class="fa-regular fa-folder-open"></i> Projets</li>
+                <li class="tab-link" data-tab="tcs"><i class="fa-solid fa-shield-halved"></i> TCS</li>
+                <li class="tab-link" data-tab="veilles"><i class="fa-solid fa-satellite-dish"></i> Veilles</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ONGLET : ACCUEIL -->
+        <section id="accueil" class="tab-content active">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>Michel GOMEZ</h1>
+                    <h2>BTS SIO SISR — Session 2027</h2>
+                    <h3 class="school-name">M2S Formation Vitrolles</h3>
+                    
+                    <p class="description">
+                        Passionné par l'infrastructure IT et les nouvelles technologies, je développe des compétences en administration système, sécurité réseau et virtualisation.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary" onclick="document.querySelector('[data-tab=\'projets\']').click(); return false;">
+                            <i class="fa-solid fa-server"></i> Mes réalisations techniques <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="mailto:Michel.GOMEZ@m2sformation.com" class="btn btn-secondary">
+                            <i class="fa-regular fa-envelope"></i> Me contacter
+                        </a>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <span><i class="fa-regular fa-envelope"></i> Michel.GOMEZ@m2sformation.com</span>
+                        <span><i class="fa-solid fa-location-dot"></i> Marseille, France</span>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/michel-gomez-527530259/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:Michel.GOMEZ@m2sformation.com"><i class="fa-regular fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <img src="baie.jpg" alt="Baie de brassage IT" class="main-image">
+                    <div class="floating-card">
+                        <h4><i class="fa-solid fa-network-wired"></i> Infrastructure SISR</h4>
+                        <ul class="skills-grid">
+                            <li><span class="dot"></span> Switch Cisco & HP</li>
+                            <li><span class="dot"></span> Serveur Active Directory</li>
+                            <li><span class="dot"></span> Firewall OPNsense</li>
+                            <li><span class="dot"></span> Virtualisation Proxmox</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ONGLET : À PROPOS DE MOI -->
+        <section id="apropos" class="tab-content">
+            <div class="about-container">
+                <div class="about-header">
+                    <h2><i class="fa-regular fa-user"></i> À propos de moi</h2>
+                    <div class="about-badges">
+                        <span><i class="fa-solid fa-location-dot"></i> Marseille, France</span>
+                        <span><i class="fa-regular fa-calendar"></i> 29 ans</span>
+                        <span><i class="fa-solid fa-graduation-cap"></i> BTS SIO SISR</span>
+                    </div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-main content-box">
+                        <h3>Ma présentation</h3>
+                        <p>Passionné par l'informatique depuis l'enfance — avec, je l'avoue, une certaine fascination pour la figure du hacker façon <em>Die Hard 3</em> — et plus particulièrement par la sécurité informatique, j'ai choisi de préparer un BTS SIO option SISR.</p>
+                        <p>Ce choix s'inscrit dans la continuité d'une expérience de cinq ans sur le terrain en tant que technicien informatique itinérant, qui m'a permis de développer un fort sens de l'autonomie, de la rigueur et de la méthode.</p>
+                        <p>Actuellement au sein de M2S Formation à Vitrolles, j'effectue mon alternance au service réseau de la DSI de la Mairie de Marseille. J'y mets quotidiennement en pratique mes compétences en administration système, en gestion des réseaux et en support technique.</p>
+                        <p>Curieux, analytique et persévérant, j'apprécie particulièrement la résolution de problématiques complexes et l'optimisation des infrastructures IT.</p>
+                    </div>
+                    
+                    <div class="about-sidebar">
+                        <div class="content-box mb-20">
+                            <h3><i class="fa-solid fa-certificate"></i> Certifications</h3>
+                            <div class="certif-card">
+                                <h4>Cisco CCNA</h4>
+                                <p>Enterprise Networking, Security & Automation</p>
+                                <span class="badge-status in-progress">En cours d'acquisition</span>
+                            </div>
+                        </div>
+                        
+                        <div class="content-box">
+                            <h3><i class="fa-solid fa-route"></i> Parcours Professionnel</h3>
+                            <ul class="timeline">
+                                <li>
+                                    <div class="timeline-content">
+                                        <h4>MG Express IT</h4>
+                                        <p>Création d'entreprise - Septembre 2026</p>
+                                        <span class="badge-status current">En cours</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-content">
+                                        <h4>Alternance BTS SIO</h4>
+                                        <p>Mairie de Marseille / M2S Formation - Depuis Septembre 2025</p>
+                                        <span class="badge-status current">En cours</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-content">
+                                        <h4>Technicien Informatique</h4>
+                                        <p>Impec Pro - Durée : 2,5 ans</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-content">
+                                        <h4>Technicien Informatique</h4>
+                                        <p>Iris Informatique - Durée : 2,5 ans</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ONGLET : BTS SIO -->
+        <section id="bts" class="tab-content">
+            <div class="bts-container max-w-1000">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="mac-dot close"></span>
+                        <span class="mac-dot minimize"></span>
+                        <span class="mac-dot expand"></span>
+                        <span class="terminal-title">formation_info.sh</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="cmd"><span class="prompt">$</span> BTS_SIO_2027 > Formez-vous aux métiers du numérique_<span class="cursor"></span></p>
+                        <h2 class="terminal-h2">BTS SIO</h2>
+                        <p class="terminal-subtitle">Services Informatiques aux Organisations</p>
+                        <div class="terminal-badges">
+                            <span class="t-badge"><i class="fa-solid fa-layer-group"></i> Niveau 5 (Bac+2)</span>
+                            <span class="t-badge"><i class="fa-regular fa-clock"></i> 2 années</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bts-info-grid">
+                    <div class="info-card">
+                        <h3><i class="fa-solid fa-network-wired"></i> Spécialisation SISR</h3>
+                        <p>L'option <strong>Solutions d'Infrastructure, Systèmes et Réseaux</strong> forme à l'administration des réseaux, la gestion des serveurs, la virtualisation et la cybersécurité pour garantir la disponibilité et la sécurité des données.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3><i class="fa-solid fa-briefcase"></i> Débouchés</h3>
+                        <ul class="custom-list">
+                            <li>Administrateur Systèmes et Réseaux</li>
+                            <li>Technicien d'infrastructure (Support N2/N3)</li>
+                            <li>Pilote d'exploitation</li>
+                            <li>Analyste Cybersécurité Junior</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h3><i class="fa-solid fa-euro-sign"></i> Salaires (Profil Junior)</h3>
+                        <p>À la sortie du BTS, un technicien supérieur ou administrateur junior peut prétendre à un salaire allant de :</p>
+                        <div class="salary-range">
+                            <span>24 000 €</span> <i class="fa-solid fa-arrow-right-long"></i> <span>30 000 € / an</span>
+                        </div>
+                        <p class="salary-note">*Brut annuel, variable selon la région et l'entreprise.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ONGLET : ENTREPRISE -->
+        <section id="entreprise" class="tab-content">
+            <div class="content-box max-w-1000">
+                <h2>Mon Alternance : DSI de la Mairie de Marseille</h2>
+                <div class="logo-container">
+                    <img src="Armoiries_de_Marseille.svg.png" alt="Armoiries de Marseille" class="img-small" style="max-width: 150px; display: block; margin: 0 auto 20px;">
+                </div>
+                <p>À la DSI de la mairie de Marseille depuis septembre 2025, je participe au soutien technique des 18 000 agents qui servent plus de 800 000 habitants.</p>
+                <p>Nous gérons un parc étendu comprenant l'Hôtel de ville, 470 écoles, 110 CMA, 60 crèches et divers services. Dans ce cadre, je m'occupe de :</p>
+                <ul class="custom-list">
+                    <li>La configuration des switchs et routeurs.</li>
+                    <li>La maintenance matérielle.</li>
+                    <li>Le déploiement des badges pour la gestion du temps.</li>
+                    <li>L'installation physique de bornes Wi-Fi en PoE avec switch PoE.</li>
+                    <li>La création de lignes téléphoniques et le brassage de prises réseau.</li>
+                    <li>La remise en ordre des baies de brassage et le diagnostic des pannes internet.</li>
+                </ul>
+                
+                <h3 style="margin-top: 40px; color: var(--primary-blue); font-weight: 800;"><i class="fa-solid fa-camera-retro"></i> Intervention sur baie de brassage</h3>
+                <div class="gallery">
+                    <figure>
+                        <div class="img-wrapper">
+                            <img src="avant.jpg" alt="Baie de brassage Avant" class="clickable-image">
+                        </div>
+                        <figcaption>Avant intervention</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="img-wrapper">
+                            <img src="apres.jpg" alt="Baie de brassage Après" class="clickable-image">
+                        </div>
+                        <figcaption>Après intervention</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ONGLET : MES CERTIFICATIONS -->
+        <section id="certifications" class="tab-content">
+            <div class="content-box max-w-1000">
+                <h2>Mes Certifications</h2>
+                <p>Retrouvez ici le détail des certifications obtenues ou en cours de préparation dans le cadre de ma formation.</p>
+                <div class="certif-card mb-20" style="margin-top: 20px;">
+                    <h3 style="color: var(--primary-blue);"><i class="fa-solid fa-network-wired"></i> Cisco CCNA</h3>
+                    <p style="font-weight: 700; font-size: 1.1rem; color: var(--text-white);">Enterprise Networking, Security & Automation</p>
+                    <span class="badge-status in-progress" style="margin-top: 10px;">En cours de préparation</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ONGLET : PROJETS -->
+        <section id="projets" class="tab-content">
+            <div class="content-box max-w-1000">
+                <h2>Mes Compétences & Réalisations Techniques</h2>
+                <p style="margin-bottom: 30px;">Voici quelques exemples concrets de mes interventions et configurations en environnement de production et laboratoire.</p>
+                
+                <div class="gallery">
+                    <figure>
+                        <div class="img-wrapper">
+                            <img src="conf switch.png" alt="Configuration Switch" class="clickable-image">
+                        </div>
+                        <figcaption><i class="fa-solid fa-code"></i> Configuration Switch CLI</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="img-wrapper">
+                            <img src="diag réseau.png" alt="Dashboard Cisco Catalyst" class="clickable-image">
+                        </div>
+                        <figcaption><i class="fa-solid fa-chart-line"></i> Dashboard Cisco Catalyst</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="img-wrapper">
+                            <img src="mitel.png" alt="Mitel MiVoice" class="clickable-image">
+                        </div>
+                        <figcaption><i class="fa-solid fa-phone-volume"></i> Création Ligne (Mitel)</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="img-wrapper">
+                            <img src="badgeuse.jpg" alt="Installation Badgeuse" class="clickable-image">
+                        </div>
+                        <figcaption><i class="fa-solid fa-id-badge"></i> Badgeuse routeur 4G</figcaption>
+                    </figure>
+                </div>
+
+                <h3 style="margin-top: 50px; color: var(--primary-blue); font-weight: 800;"><i class="fa-solid fa-book-open"></i> Procédures & Documentations</h3>
+                
+                <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center; background: #ffffff; border: 2px solid var(--border-color); border-radius: 12px; padding: 20px; margin-top: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <div style="flex: 1 1 200px; max-width: 300px;">
+                        <img src="pool.png" alt="Proxmox Pools" class="clickable-image" style="width: 100%; border-radius: 8px; border: 1px solid var(--border-color); box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+                    </div>
+                    <div style="flex: 2 1 300px;">
+                        <h4 style="color: var(--text-white); font-size: 1.2rem; font-weight: 800; margin-bottom: 10px;">Cloisonnement des permissions sous Proxmox VE</h4>
+                        <p style="color: var(--text-gray); font-size: 1.05rem; font-weight: 500; margin-bottom: 20px; line-height: 1.5;">Cette procédure explique comment restreindre les utilisateurs Proxmox à des pools dédiés (SIO1 et SIO2) avec des permissions strictes sur le stockage et les cartes réseau.</p>
+                        
+                        <!-- LE BOUTON MIS À JOUR EST ICI -->
+                        <a href="Procédure Proxmox - Permissions Utilisateurs.docx" download class="btn btn-primary" style="display: inline-flex; width: max-content; padding: 12px 20px; font-size: 1rem;"><i class="fa-solid fa-download"></i> Télécharger la procédure</a>
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- ONGLET : TCS -->
+        <section id="tcs" class="tab-content">
+            <div class="content-box max-w-1000">
+                <h2>Tableau de Compétences de Synthèse (TCS)</h2>
+                <p>Retrouvez ci-dessous la cartographie de mes compétences validées au cours de ma formation SISR.</p>
+                <a href="#" class="btn btn-primary" style="display:inline-block; margin-top:20px;"><i class="fa-solid fa-download"></i> Télécharger mon TCS (PDF)</a>
+            </div>
+        </section>
+
+        <!-- ONGLET : VEILLES -->
+        <section id="veilles" class="tab-content">
+            <div class="content-box max-w-1000">
+                <h2>Veilles Technologiques</h2>
+                <p>Section dédiée au suivi des évolutions technologiques en matière d'infrastructures, de réseaux et de cybersécurité.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Fenêtre modale pour l'aperçu plein écran des images -->
+    <div id="imageModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
